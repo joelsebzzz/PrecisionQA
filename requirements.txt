@@ -1,0 +1,35 @@
+# ============================================================
+#  requirements.txt  –  v3
+#  Install:  pip install -r requirements.txt
+#
+#  NOTE: For CPU-only PyTorch (saves ~1 GB), run FIRST:
+#    pip install torch --index-url https://download.pytorch.org/whl/cpu
+# ============================================================
+
+# UI
+gradio>=4.0.0
+
+# File extraction
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+
+# Embeddings + Cross-encoder reranker
+sentence-transformers>=2.7.0
+
+# BM25 keyword retrieval
+rank-bm25>=0.2.2
+
+# Vector store
+faiss-cpu>=1.7.4
+
+# LLM
+transformers>=4.40.0
+sentencepiece>=0.1.99
+torch>=2.0.0
+
+# NLP utilities  ← NEW
+nltk>=3.8.1               # sentence tokenisation + Porter stemmer
+pyspellchecker>=0.8.1     # query spell correction
+
+# Utilities
+numpy>=1.24.0
